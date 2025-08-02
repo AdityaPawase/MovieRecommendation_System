@@ -1,0 +1,35 @@
+@charset "UTF-8";
+.movie-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.movie {
+    width: 180px; /* Adjust the width of each movie card */
+    text-align: center;
+}
+
+.movie img {
+    width: 100%; /* Make images responsive to the container */
+    height: auto;
+    border-radius: 10px; /* Optional: Add rounded corners */
+    transition: transform 0.3s ease-in-out;
+}
+
+.movie img:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+.movie p {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
